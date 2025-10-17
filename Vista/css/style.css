@@ -1,0 +1,289 @@
+body{
+	background: #263238;
+}
+
+.principal{
+	background: #eceff1;
+	border-radius: 10px;
+	border: 1px solid #CCC;
+	box-shadow: 5px 5px 8px #CCC;
+	display: block;
+	margin: 10px auto;
+	padding: 10px;
+	text-align: center;
+}
+
+
+
+.barra-nav li{
+	margin: 10px 30px;
+}
+
+.barra-nav span{
+	color: white;
+	font-size: 15px;
+}
+
+.logo{
+	width: 300px;
+	height: 50 px;
+	margin: 0px 10px 0 10px;
+	display: block;
+}
+
+.right{
+	display: flex;
+justify-content: right;
+}
+
+.carousel-item{
+	height: 10cm;
+}
+
+.carousel-item img{
+	position: absolute;
+	width: 100%;
+	height: 10cm;
+	top: 0;
+	left: 0;
+	filter: brightness(0.75);
+}
+
+.cartelera{
+	max-width: 250px;
+	min-height: 330px;
+	border: 1px solid #EEE;
+	margin: 30px auto;
+	border-radius: 25px;
+	background-color: black;
+	box-shadow: 5px 5px 10px #CCC;
+	display: block;
+	padding: 0 0 10px 0;
+	text-align: center;
+}
+
+.cartelera img{
+	width: 200px;
+	height: 280px;
+	margin: 10px 0px;
+}
+
+.titulo{
+	font-weight: bold;
+	font-size: 2em;
+	padding: 16px 0 0 0;
+	text-transform: uppercase;
+}
+
+.footer-cine{
+	padding: 20px 0;
+    color: #fff;
+    text-align: center;
+}
+
+.icono{
+	font-size: 2rem;
+    margin: 0 10px;
+	color: #fff;
+}
+
+.section{
+	border-radius: 20px;
+}
+
+.fondo-cine{
+	background-image: url(../img/fondoEslogan.jpg);
+	background-size: 100%  100%;
+}
+
+.quever{
+	max-width: 450px;
+	min-height: 600px;
+	border: 1px solid #EEE;
+	margin: 30px auto;
+	border-radius: 25px;
+	background-color: white;
+	box-shadow: 5px 5px 10px #CCC;
+	display: block;
+	padding: 0 0 10px 0;
+	text-align: center;
+}
+
+.quever img{
+	width: 400px;
+	height: 560px;
+	margin: 10px 0px;
+}
+
+.principal2{
+	margin: 30px;
+}
+
+.form{
+	background: white;
+	max-width: 400px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+	border-radius: 20px;
+	padding: 10px;
+}
+
+.titulo{
+	font-size: 25px;
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 20px;
+	border-bottom: 2px solid #CCC;
+}
+
+label{
+	display: block;
+	margin-bottom: 5px;
+}
+
+.form div input{
+	width: 100%;
+	height: 35px;
+	border-radius: 10px;
+	border: 2px solid #CCC;
+	padding: 0 30px;
+	box-shadow: 2px 2px 4px #CCC;
+}
+
+.form div {
+	margin-bottom: 15px;
+}
+
+.form div i{
+	position: absolute;
+	padding: 10px;
+}
+
+.err-icon{
+	color: red;
+	opacity: 0;
+}
+
+.ok-icon{
+	color: green;
+	opacity: 0;
+}
+
+.error{
+	color: red;
+	font-size: 13px;
+	margin-top: 5px;
+}
+
+.enviar{
+	margin-top: 10px;
+	width: 100%;
+	height: 30px;
+	background: lightgreen;
+	border: 2px solid lightgreen;
+	border-radius: 10px;
+	color: white;
+	font-size: 15px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.registrar{
+	margin-top: 10px;
+	width: 100%;
+	height: 30px;
+	background: lightblue;
+	border: 2px solid lightblue;
+	border-radius: 10px;
+	color: white;
+	font-size: 15px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+button:hover{
+	opacity: 0.9;
+}
+
+.color{
+	color: white;
+}
+
+.img_login{
+	width: 400px;
+	height: 400px;
+	margin: 0px auto 10px;
+	display: block;
+	margin: 20px;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+th, td {
+	border: 1px solid #ddd;
+	padding: 8px;
+	text-align: center;
+}
+th {
+	background-color: #607d8b;
+}
+
+.col-12 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-custom {
+    background-color: #37474f;
+  }
+
+
+  body {
+	font-family: Arial, sans-serif;
+  }
+  
+  #formulario {
+	width: 80%;
+	margin: auto;
+  }
+  
+  .grid-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+  }
+  
+  .grid-item {
+	display: flex;
+	flex-direction: column;
+  }
+  
+  .full-width {
+	grid-column: span 3;
+	text-align: center;
+  }
+  
+  label {
+	margin-bottom: 5px;
+  }
+  
+  input[type="text"],
+  select {
+	padding: 10px;
+	font-size: 16px;
+  }
+  
+  button {
+	padding: 10px 20px;
+	font-size: 16px;
+	cursor: pointer;
+	background-color: #607d8b ;
+	color: white;
+	border: none;
+	border-radius: 5px;
+  }
+  
+  button:hover {
+	background-color: #607d8b ;
+  }
+  
